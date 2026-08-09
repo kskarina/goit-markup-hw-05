@@ -203,7 +203,6 @@
 }
 
 .custom-checkbox-icon {
-  /* fill: transparent; */
   fill: #f4f4fd;
   opacity: 0;
 
@@ -215,6 +214,7 @@
 }
 
 .original-checkbox:checked + .privacy-policy-label .custom-checkbox-icon {
+  /* fill: #f4f4fd; */
   opacity: 1;
 }
 
